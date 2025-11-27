@@ -3,6 +3,10 @@ target/
 test.log
 *.swp
 *.iml
+.cifuzz/
+.cifuzz-corpus/
+.cifuzz-findings/
+lcov.info
 .classpath
 .project
 .settings/
@@ -12,3 +16,6 @@ pom.xml.versionsBackup
 release.sh
 rebel.xml
 src/main/resources/rebel.xml
+
+*.log
+src/test/resources/org/**
